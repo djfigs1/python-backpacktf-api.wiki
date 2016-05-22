@@ -32,9 +32,6 @@ A standard backpack.tf response includes if the request was successful, a failur
     >>> print mp.getFailureMessage()
     This API Key is not valid.
   
-    >>> print mp.getServerTime()
-    1463942972
-  
 ***
 
     >>> mp = MarketPrices('XXXXXXXXXXXXXXXXXXXXXXXX')
