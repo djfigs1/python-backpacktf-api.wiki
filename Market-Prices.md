@@ -1,8 +1,8 @@
 # Setup
 Creating an instance of MarketPrices requires an api key, however _**the App-ID is optional**_. By default, the app-id is 440 (Team Fortress 2). 
 
-    from pyPackTF import MarketPrices
-    mp = MarketPrices(API Key, App-ID)
+    >>> from pyPackTF import MarketPrices
+    >>> mp = MarketPrices(API Key, App-ID)
 
 # Function List
 
